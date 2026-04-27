@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ناب الظل | Shadow Fang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="لعبة الحية">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Shadow Fang</p>
+            <h1>ناب الظل</h1>
+          </div>
+          <div class="stats" aria-label="إحصائيات اللعبة">
+            <div class="stat">
+              <span>النقاط</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+              <span>الأفضل</span>
+              <strong id="best">0</strong>
+            </div>
+            <div class="stat danger">
+              <span>الخطر</span>
+              <strong id="danger">1</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="arena-wrap">
+          <canvas id="game" width="720" height="720" aria-label="ساحة لعبة الحية"></canvas>
+          <div class="vignette" aria-hidden="true"></div>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <p class="label">استعد</p>
+              <h2 id="overlayTitle">الجوع يتحرك في الظلام</h2>
+              <p id="overlayText">اجمع العيون الحمراء، تجنب الأشواك والجدران، ولا تثق بالظلال.</p>
+              <button id="startBtn" type="button">ابدأ اللعب</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="hint">التحكم: الأسهم أو WASD</div>
+          <div class="actions">
+            <button id="pauseBtn" type="button" aria-label="إيقاف مؤقت">إيقاف</button>
+            <button id="restartBtn" type="button" aria-label="إعادة اللعب">إعادة</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
